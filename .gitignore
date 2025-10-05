@@ -1,0 +1,27 @@
+# === Unity Project ===
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Pp]ackages/manifest.json
+[Pp]ackages/packages-lock.json
+
+# === Visual Studio ===
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
